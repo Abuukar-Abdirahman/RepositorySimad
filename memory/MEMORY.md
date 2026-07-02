@@ -1,0 +1,4 @@
+- [Project Overview](project_overview.md) — Institutional Repository: Laravel 12 + Filament + Inertia/React + Python AI + GROBID + PostgreSQL
+- [Current Progress](setup_progress.md) — Phase 1-3 done, Phase 4 frontend built, similarity fix applied, needs testing
+- [User Profile](user_profile.md) — Familiar with Laravel/Filament, new to PostgreSQL/Docker/Python/React, uses Windows 11 + XAMPP
+- [Local Dev Setup](local-dev-setup.md) — Run app: XAMPP PHP + composer.phar + PG13 db simad_thesis (pwd 1666); php.ini exts, storage dirs, seeder, admin login

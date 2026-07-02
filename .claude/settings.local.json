@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php artisan:*)",
+      "Bash(composer show:*)",
+      "Bash(xargs grep:*)",
+      "Bash(composer require:*)",
+      "Bash(npm run:*)"
+    ]
+  }
+}
